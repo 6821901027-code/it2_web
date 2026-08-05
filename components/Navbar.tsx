@@ -67,9 +67,17 @@ export default function Navbar() {
           )}
 
           {user?.role === "admin" && (
+            <>
             <li>
-              <Link href="/admin/users">Admin</Link>
+              <Link href="/admin/categories">categories</Link>
             </li>
+            <li>
+              <Link href="/admin/products">products</Link>
+            </li>
+            <li>
+              <Link href="/admin/users">users</Link>
+            </li>
+            </>
           )}
 
           {!user ? (
