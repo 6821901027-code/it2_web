@@ -45,7 +45,7 @@ export default function Navbar() {
     <nav className="navbar">
       <div className="container">
         <Link href="/" className="logo">
-          ROBOT SHOP
+          Logistics web
         </Link>
 
         <button className="menu-btn" onClick={() => setMenuOpen(!menuOpen)}>
