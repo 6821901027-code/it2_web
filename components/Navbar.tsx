@@ -69,13 +69,16 @@ export default function Navbar() {
           {user?.role === "admin" && (
             <>
             <li>
-              <Link href="/admin/categories">categories</Link>
+              <Link href="/admin/users">Admin</Link>
             </li>
             <li>
-              <Link href="/admin/products">products</Link>
+              <Link href="/admin/blogs">บทความ</Link>
             </li>
             <li>
-              <Link href="/admin/users">users</Link>
+              <Link href="/admin/categories">เพิ่มประเภทสินค้า</Link>
+            </li>
+            <li>
+              <Link href="/admin/products">เพิ่มสินค้า</Link>
             </li>
             </>
           )}
