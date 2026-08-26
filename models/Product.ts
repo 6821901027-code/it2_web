@@ -81,5 +81,4 @@ productSchema.index({
 });
 
 const Product: Model<IProduct> = mongoose.models.Product || mongoose.model<IProduct>("Product", productSchema);
-
 export default Product;

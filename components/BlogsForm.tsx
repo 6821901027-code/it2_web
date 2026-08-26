@@ -2,7 +2,7 @@
 
 import { FormEvent, useState } from "react";
 
-export default function BlogsForm() {
+export default function BlogForm() {
   const [title, setTitle] = useState("");
   const [slug, setSlug] = useState("");
   const [content, setContent] = useState("");
@@ -44,10 +44,10 @@ export default function BlogsForm() {
       const data = await response.json();
 
       if (!response.ok) {
-        throw new Error(data.message ?? "เพิ่มหมวดหมู่ไม่สำเร็จ");
+        throw new Error(data.message ?? "เพิ่มข้อมูลไม่สำเร็จ");
       }
 
-      setMessage("เพิ่มหมวดหมู่สำเร็จ");
+      setMessage("เพิ่มข้อมูลสำเร็จ");
       setTitle("");
       setSlug("");
       setContent("");
@@ -67,11 +67,11 @@ export default function BlogsForm() {
       onSubmit={handleSubmit}
       className="mx-auto max-w-xl space-y-4 rounded-xl border p-6"
     >
-      <h1 className="text-2xl font-bold">เพิ่มบทความ</h1>
+      <h1 className="text-2xl font-bold">เพิ่มข้อมูล</h1>
 
       <div>
         <label className="mb-1 block font-medium">
-          ชื่อบทความ
+          ชื่อข้อมูล
         </label>
 
         <input
@@ -122,7 +122,7 @@ export default function BlogsForm() {
         disabled={submitting}
         className="rounded-lg bg-black px-5 py-2 text-white disabled:opacity-50"
       >
-        {submitting ? "กำลังบันทึก..." : "เพิ่มหมวดหมู่"}
+        {submitting ? "กำลังบันทึก..." : "เพิ่มข้อมูล"}
       </button>
     </form>
   );

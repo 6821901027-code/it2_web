@@ -1,12 +1,13 @@
 import mongoose from "mongoose";
 
-const UserSchema = new mongoose.Schema(
-    {
-    name: String,
-    password: String,
+const BlogSchema = new mongoose.Schema(
+  {
+    title: String,
+    slug : String,
     content: String,
-    },
+
+  },
   { timestamps: true }
 );
 
-export default mongoose.models.User || mongoose.model("User", UserSchema);
+export default mongoose.models.Blog || mongoose.model("Blog", BlogSchema);
